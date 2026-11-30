@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app.py": {
+      "maxDuration": 300,
+      "excludeFiles": "{output/**,KEL6_PROJECT3_IRIS.ipynb,eda.py,cek_dataset.py,build_cache.py,README.md,requirements-dev.txt}"
+    }
+  }
+}

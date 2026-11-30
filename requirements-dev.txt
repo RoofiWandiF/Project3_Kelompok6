@@ -1,0 +1,5 @@
+# Untuk pengembangan lokal (EDA, notebook). Website sendiri hanya butuh requirements.txt
+-r requirements.txt
+matplotlib==3.11.2
+seaborn==0.13.2
+ipykernel
